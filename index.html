@@ -290,7 +290,7 @@ var DATA = [{"n":0,"cum":0.0,"na":"دبكلي امينبي جامي","yaw":16.5,
 
   if (location.hash === '#walk') { document.getElementById('go').click(); }
   var qk = (location.search.match(/[?&]k=(\d+)/)||[])[1];
-  if (qk !== undefined) { document.getElementById('go').click(); dist = DATA[Math.min(N-1, parseInt(qk,10))].cum + 0.1; cur = -1; }
+  if (qk !== undefined) { document.getElementById('go').click(); dist = DATA[Math.min(N-1, parseInt(qk,10))].cum + 0.1; cur = -1; speed = 0; }
   window.addEventListener('orientationchange', resize);
   window.addEventListener('resize', resize);
   requestAnimationFrame(tick);
